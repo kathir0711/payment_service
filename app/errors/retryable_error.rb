@@ -1,0 +1,1 @@
+class RetryableError < StandardError; end
